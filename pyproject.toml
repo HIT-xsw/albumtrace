@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "albumtrace"
+version = "0.1.0"
+description = "Read-only audit of local photo and video migrations using hashes and capture timestamps"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+albumtrace = "albumtrace.cli:main"
+
+[tool.setuptools]
+packages = ["albumtrace"]
